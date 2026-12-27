@@ -1,3 +1,16 @@
+# pawn-redis — Rust port (Fase 8)
+
+> **Rust rewrite** for [samp-server-rust](https://github.com/NathanKanaeru/samp-rust),
+> clean-room from the original `.inc` + public documentation.
+> Source: [`rust/crates/plugin-redis`](rust/crates/plugin-redis). 21 natives, RESP2 client, pub/sub, mock-tested.
+> Build: `cd rust && cargo build --release -p plugin-redis`, or static-link
+> via the server `plugin-redis` feature.
+>
+> Credits: original by Southclaws. Licence: see LICENSE (unchanged). Original
+> documentation follows below.
+
+---
+
 # Redis for SA:MP
 
 A powerful Redis plugin granting access to a fast in-memory database and
